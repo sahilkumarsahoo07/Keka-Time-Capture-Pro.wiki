@@ -88,4 +88,4 @@ Choose your alert sound:
 
 ---
 
-[← Back to Wiki Home](Home.md)
+[← Back to Wiki Home](Home)
