@@ -74,4 +74,4 @@ The UI uses subtle transparency and blur effects (glassmorphism) on cards to cre
 
 ---
 
-[← Back to Wiki Home](Home.md)
+[← Back to Wiki Home](Home)
