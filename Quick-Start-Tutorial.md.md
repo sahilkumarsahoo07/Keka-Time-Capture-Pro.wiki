@@ -182,4 +182,4 @@ Now that you're set up, explore more features:
 
 ---
 
-[← Back to Wiki Home](Home.md)
+[← Back to Wiki Home](Home)
