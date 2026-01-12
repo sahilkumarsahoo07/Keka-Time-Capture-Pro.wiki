@@ -136,4 +136,4 @@ A: Ensure you have visited the Keka attendance page for the selected week to syn
 
 ---
 
-[← Back to Wiki Home](Home.md)
+[← Back to Wiki Home](Home)
